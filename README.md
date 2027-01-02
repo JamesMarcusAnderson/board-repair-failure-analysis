@@ -1,1 +1,65 @@
-IyBCb2FyZCBSZXBhaXIgRmFpbHVyZSBBbmFseXNpcwoKU3RydWN0dXJlZCBmYWlsdXJlLWFuYWx5c2lzIGNhc2Ugc3R1ZGllcyBmcm9tIGEgd29ya2luZyBib2FyZC1yZXBhaXIgcHJhY3RpY2UKKEJhcmVCb2FyZCwgSG91c3RvbiBUWCDigJQgMTAwKyBib2FyZHMgcmVwYWlyZWQgZm9yIHBheWluZyBjbGllbnRzKS4gRXZlcnkgY2FzZQpmb2xsb3dzIHRoZSBzYW1lIGRpc2NpcGxpbmU6IHN5bXB0b20g4oaSIG1lYXN1cmVtZW50cyDihpIgcm9vdCBjYXVzZSDihpIgcmVwYWlyIOKGkgp2ZXJpZmljYXRpb24gdW5kZXIgbG9hZC4gTm8gYm9hcmQgbGVhdmVzIG9uIGEgImxvb2tzIGZpeGVkLiIKCk1ldGhvZDogc2NoZW1hdGljLWd1aWRlZCBmYXVsdCBpc29sYXRpb24gd2l0aCBvc2NpbGxvc2NvcGUsIGxvZ2ljIGFuYWx5emVyLAphbmQgbXVsdGltZXRlci4gUmFpbHMgYXJlIGNoZWNrZWQgaW4gc2VxdWVuY2UgKGlucHV0IHByb3RlY3Rpb24g4oaSIHJlZ3VsYXRvcnMK4oaSIGxvYWRzKSwgc2hvcnRzIGFyZSBsb2NhbGl6ZWQgYnkgY3VycmVudC1saW1pdGVkIGluamVjdGlvbiBhbmQgdGhlcm1hbApvYnNlcnZhdGlvbiwgYW5kIGV2ZXJ5IHJlcGFpciBpcyBsb2FkLXZlcmlmaWVkIGJlZm9yZSByZXR1cm4uCgojIyBDYXNlIDEg4oCUIFBvd2VyLW1vYmlsaXR5IGNvbnRyb2xsZXI6IG5vIGRyaXZlLCBpbnRlcm1pdHRlbnQgY3V0b2ZmCgotICoqU3ltcHRvbToqKiBDb250cm9sbGVyIHBvd2VyZWQgb24gYnV0IGN1dCBvdXQgdW5kZXIgbG9hZDsgbm8gZmF1bHQgY29kZS4KLSAqKk1lYXN1cmVtZW50czoqKiBCYXR0ZXJ5IHJhaWwgc2FnZ2VkIGZyb20gMjQgViB0byAxNyBWIHVuZGVyIGEgMTAgQSBsb2FkOwogIG9uZSBicmlkZ2UgTU9TRkVUIHJhbiA0MCDCsEMgaG90dGVyIHRoYW4gaXRzIHBhaXIgb24gdGhlcm1hbCBjYW1lcmEuCi0gKipSb290IGNhdXNlOioqIERlZ3JhZGVkIGhpZ2gtc2lkZSBNT1NGRVQgd2l0aCByaXNpbmcgb24tcmVzaXN0YW5jZSwgcGx1cyBhCiAgZHJpZWQgYnVsayBjYXBhY2l0b3Igb24gdGhlIGJhdHRlcnkgaW5wdXQgKGhpZ2ggRVNSKS4KLSAqKlJlcGFpcjoqKiBSZXBsYWNlZCB0aGUgTU9TRkVUIHBhaXIgYW5kIHRoZSBpbnB1dCBjYXBhY2l0b3I7IGNsZWFuZWQgYW5kCiAgcmUtZmxvd2VkIHRoZSBwb3dlciBzdGFnZS4KLSAqKlZlcmlmaWNhdGlvbjoqKiBSYWlsIGhlbGQgMjMuOCBWIGF0IGZ1bGwgcmF0ZWQgbG9hZCBmb3IgYSAzMC1taW51dGUKICBsb2FkZWQgcnVuOyB0aGVybWFsIGltYWdlIGV2ZW4gYWNyb3NzIHRoZSBicmlkZ2UuCgojIyBDYXNlIDIg4oCUIEdhbWUgY29uc29sZTogbm8gcG93ZXIgYWZ0ZXIgYSBzdXJnZQoKLSAqKlN5bXB0b206KiogRGVhZCBjb25zb2xlLCBubyBzdGFuZGJ5IGxpZ2h0LCBhZnRlciBhIGhvdXNlaG9sZCBwb3dlciBzdXJnZS4KLSAqKk1lYXN1cmVtZW50czoqKiAxMiBWIGlucHV0IHByZXNlbnQgYXQgdGhlIGZ1c2U7IDUgViBzdGFuZGJ5IHJhaWwgYXQgMC40IFY7CiAgc2hvcnQgdG8gZ3JvdW5kIGxvY2FsaXplZCB0byB0aGUgc3RhbmRieSByZWd1bGF0b3Igb3V0cHV0LgotICoqUm9vdCBjYXVzZToqKiBGYWlsZWQgc3RhbmRieSByZWd1bGF0b3IgYW5kIHR3byBzaG9ydGVkIGVsZWN0cm9seXRpY3Mgb24KICB0aGUgNSBWIHJhaWwuCi0gKipSZXBhaXI6KiogUmVwbGFjZWQgdGhlIHJlZ3VsYXRvciBhbmQgY2FwYWNpdG9yczsgaW5zcGVjdGVkIHRoZSBpbnB1dAogIHByb3RlY3Rpb24gZm9yIHN1cmdlIGRhbWFnZS4KLSAqKlZlcmlmaWNhdGlvbjoqKiBTdGFuZGJ5IHJhaWwgYXQgNS4wNSBWOyBmdWxsIHBvd2VyLW9uLCB2aWRlbyBvdXRwdXQsIGFuZCBhCiAgMi1ob3VyIHNvYWsgdGVzdCBwYXNzZWQuCgojIyBDYXNlIDMg4oCUIFJvdXRlcjogcmVib290cyB1bmRlciB0cmFmZmljIGxvYWQKCi0gKipTeW1wdG9tOioqIFJvdXRlciByZWJvb3RlZCB3aGVuZXZlciB0aHJvdWdocHV0IHJvc2UuCi0gKipNZWFzdXJlbWVudHM6KiogMy4zIFYgcmFpbCByaXBwbGUgbWVhc3VyZWQgNDgwIG1WcHAgdW5kZXIgbG9hZCAoc2NvcGUsCiAgQUMtY291cGxlZCBhdCB0aGUgU29DIGRlY291cGxpbmcpOyByYWlsIGRpcHBlZCBiZWxvdyB0aGUgU29DIG1pbmltdW0gb24KICB0cmFuc21pdCBidXJzdHMuCi0gKipSb290IGNhdXNlOioqIEZhaWxlZCBvdXRwdXQgZWxlY3Ryb2x5dGljIG9uIHRoZSAzLjMgViByZWd1bGF0b3Ig4oCUIG1lYXN1cmVkCiAgY2FwYWNpdGFuY2UgYSBmcmFjdGlvbiBvZiBub21pbmFsLCBFU1IgYW4gb3JkZXIgb2YgbWFnbml0dWRlIGhpZ2guCi0gKipSZXBhaXI6KiogUmVwbGFjZWQgdGhlIGNhcGFjaXRvciB3aXRoIGEgbG93LUVTUiBwYXJ0IG9mIHRoZSBzYW1lIHJhdGluZzsKICBjaGVja2VkIHRoZSByZW1haW5pbmcgcmFpbCBjYXBhY2l0b3JzLgotICoqVmVyaWZpY2F0aW9uOioqIFJpcHBsZSAyMiBtVnBwIHVuZGVyIHRoZSBzYW1lIGxvYWQ7IDI0LWhvdXIgdHJhZmZpYyBzb2FrCiAgd2l0aCB6ZXJvIHJlYm9vdHMuCgojIyBDYXNlIDQg4oCUIEVudGVycHJpc2UgNTUwIFcgc2VydmVyIHBvd2VyIHN1cHBseTogbm8gb3V0cHV0CgotICoqU3ltcHRvbToqKiBTZXJ2ZXIgUFNVIGRlYWQg4oCUIG5vIG91dHB1dCByYWlscywgbm8gZmFuIHNwaW4uCi0gKipNZWFzdXJlbWVudHM6KiogQnVsayBjYXBhY2l0b3IgY2hhcmdlZCB0byBsaW5lIHBlYWssIFBGQyBzdGFnZSBub3QKICBzd2l0Y2hpbmc7IFBGQyBNT1NGRVQgc2hvcnRlZCBkcmFpbi10by1zb3VyY2U7IGJ1bGsgY2FwYWNpdG9yIG1lYXN1cmVkCiAgc3dvbGxlbiB3aXRoIGhpZ2ggRVNSLgotICoqUm9vdCBjYXVzZToqKiBGYWlsZWQgYnVsayBjYXBhY2l0b3IgcmFpc2VkIFBGQyByaXBwbGUgY3VycmVudCB1bnRpbCB0aGUKICBQRkMgTU9TRkVUIGZhaWxlZCBzaG9ydC4KLSAqKlJlcGFpcjoqKiBSZXBsYWNlZCB0aGUgUEZDIE1PU0ZFVCBhbmQgYnVsayBjYXBhY2l0b3I7IHZlcmlmaWVkIHRoZSBnYXRlCiAgZHJpdmVyIGFuZCBjdXJyZW50LXNlbnNlIHBhdGggYmVmb3JlIHBvd2VyLXVwOyBicm91Z2h0IHRoZSBzdXBwbHkgdXAgb24gYQogIGN1cnJlbnQtbGltaXRlZCBzb3VyY2UuCi0gKipWZXJpZmljYXRpb246KiogQWxsIG91dHB1dCByYWlscyBpbiByZWd1bGF0aW9uOyBsb2FkLXZlcmlmaWVkIGF0IDQwMCBXCiAgZm9yIG9uZSBob3VyIHdpdGggc3RhYmxlIHRlbXBlcmF0dXJlcy4KCk1vcmUgY2FzZSBzdHVkaWVzIGFuZCBwcm9jZWR1cmVzOiBodHRwczovL0phbWVzTWFyY3VzQW5kZXJzb24uZ2l0aHViLmlvL3JlcGFpcnMuaHRtbApQcmFjdGljZTogaHR0cHM6Ly9iYXJlYm9hcmQub3JnCg==
+# Board Repair Failure Analysis
+
+Structured failure-analysis case studies from a working board-repair practice
+(BareBoard, Houston TX — 100+ boards repaired for paying clients). Every case
+follows the same discipline: symptom → measurements → root cause → repair →
+verification under load. No board leaves on a "looks fixed."
+
+Method: schematic-guided fault isolation with oscilloscope, logic analyzer,
+and multimeter. Rails are checked in sequence (input protection → regulators
+→ loads), shorts are localized by current-limited injection and thermal
+observation, and every repair is load-verified before return.
+
+## Case 1 — Power-mobility controller: no drive, intermittent cutoff
+
+- **Symptom:** Controller powered on but cut out under load; no fault code.
+- **Measurements:** Battery rail sagged from 24 V to 17 V under a 10 A load;
+  one bridge MOSFET ran 40 °C hotter than its pair on thermal camera.
+- **Root cause:** Degraded high-side MOSFET with rising on-resistance, plus a
+  dried bulk capacitor on the battery input (high ESR).
+- **Repair:** Replaced the MOSFET pair and the input capacitor; cleaned and
+  re-flowed the power stage.
+- **Verification:** Rail held 23.8 V at full rated load for a 30-minute
+  loaded run; thermal image even across the bridge.
+
+## Case 2 — Game console: no power after a surge
+
+- **Symptom:** Dead console, no standby light, after a household power surge.
+- **Measurements:** 12 V input present at the fuse; 5 V standby rail at 0.4 V;
+  short to ground localized to the standby regulator output.
+- **Root cause:** Failed standby regulator and two shorted electrolytics on
+  the 5 V rail.
+- **Repair:** Replaced the regulator and capacitors; inspected the input
+  protection for surge damage.
+- **Verification:** Standby rail at 5.05 V; full power-on, video output, and a
+  2-hour soak test passed.
+
+## Case 3 — Router: reboots under traffic load
+
+- **Symptom:** Router rebooted whenever throughput rose.
+- **Measurements:** 3.3 V rail ripple measured 480 mVpp under load (scope,
+  AC-coupled at the SoC decoupling); rail dipped below the SoC minimum on
+  transmit bursts.
+- **Root cause:** Failed output electrolytic on the 3.3 V regulator — measured
+  capacitance a fraction of nominal, ESR an order of magnitude high.
+- **Repair:** Replaced the capacitor with a low-ESR part of the same rating;
+  checked the remaining rail capacitors.
+- **Verification:** Ripple 22 mVpp under the same load; 24-hour traffic soak
+  with zero reboots.
+
+## Case 4 — Enterprise 550 W server power supply: no output
+
+- **Symptom:** Server PSU dead — no output rails, no fan spin.
+- **Measurements:** Bulk capacitor charged to line peak, PFC stage not
+  switching; PFC MOSFET shorted drain-to-source; bulk capacitor measured
+  swollen with high ESR.
+- **Root cause:** Failed bulk capacitor raised PFC ripple current until the
+  PFC MOSFET failed short.
+- **Repair:** Replaced the PFC MOSFET and bulk capacitor; verified the gate
+  driver and current-sense path before power-up; brought the supply up on a
+  current-limited source.
+- **Verification:** All output rails in regulation; load-verified at 400 W
+  for one hour with stable temperatures.
+
+More case studies and procedures: https://JamesMarcusAnderson.github.io/repairs.html
+Practice: https://bareboard.org
